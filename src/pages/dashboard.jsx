@@ -2294,10 +2294,12 @@ function Dashboard() {
                       </option>
                       <option value="COED">College of Education</option>
                       <option value="COENG">College of Engineering</option>
+                      <option value="CONAHS">
+                        College of Nursing and Allied Health Sciences
+                      </option>
                       <option value="GENED">General Education</option>
                       <option value="LAW">College of Law</option>
                       <option value="MEDICINE">College of Medicine</option>
-                      <option value="NURSING">College of Nursing</option>
                     </select>
                   </div>
 

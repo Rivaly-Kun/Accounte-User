@@ -100,7 +100,9 @@ function AddBookModal({
               <option value="GENED">General Education</option>
               <option value="COAB">Accountancy and Business</option>
               <option value="CICTE">Education</option>
-              <option value="NAHS">Nursing and Allied Health Sciences</option>
+              <option value="CONAHS">
+                College of Nursing and Allied Health Sciences
+              </option>
               <option value="CHM">Hospitality Management</option>
               <option value="POLSCI">Political Science and Governance</option>
             </select>

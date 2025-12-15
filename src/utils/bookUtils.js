@@ -6,7 +6,11 @@ export const CATEGORY_FILTERS = [
     label: "Accountancy and Business",
     codes: ["COAB"],
   },
-  { id: "nahs", label: "Nursing and Allied Health Sciences", codes: ["NAHS"] },
+  {
+    id: "conahs",
+    label: "College of Nursing and Allied Health Sciences",
+    codes: ["CONAHS", "NAHS"],
+  },
   { id: "chm", label: "Hospitality Management", codes: ["CHM"] },
   {
     id: "polsci",

@@ -84,7 +84,7 @@ function ProfileModal({
           <p className="text-gray-600">User not found</p>
           <button
             onClick={onClose}
-            className="mt-4 px-6 py-2 bg-gradient-to-r from-[#11302b] to-[#1a4a40] text-white rounded-xl"
+            className="mt-4 px-6 py-2 bg-linear-to-r from-[#11302b] to-[#1a4a40] text-white rounded-xl"
           >
             Close
           </button>
@@ -279,7 +279,7 @@ function ProfileModal({
       <div className="min-h-screen pb-20">
         <div className="max-w-5xl mx-auto bg-white rounded-3xl shadow-2xl relative">
           {/* Cover Photo Section */}
-          <div className="relative h-64 sm:h-80 bg-gradient-to-r from-[#11302b] to-[#1a4a40]">
+          <div className="relative h-64 sm:h-80 bg-linear-to-r from-[#11302b] to-[#1a4a40]">
             {coverImageSrc ? (
               <img
                 src={coverImageSrc}
@@ -287,7 +287,7 @@ function ProfileModal({
                 className="h-full w-full object-cover"
               />
             ) : (
-              <div className="h-full w-full bg-gradient-to-br from-[#11302b] via-[#1a4a40] to-[#56806d]" />
+              <div className="h-full w-full bg-linear-to-br from-[#11302b] via-[#1a4a40] to-[#56806d]" />
             )}
             <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-black/5 via-transparent to-black/20" />
 
@@ -393,7 +393,7 @@ function ProfileModal({
               {isOwnProfile ? (
                 <button
                   onClick={() => setShowEditProfile((prev) => !prev)}
-                  className="px-6 py-2.5 bg-gradient-to-r from-[#11302b] to-[#1a4a40] text-white rounded-lg font-semibold hover:from-[#0d251f] hover:to-[#11302b] transition text-sm sm:text-base"
+                  className="px-6 py-2.5 bg-linear-to-r from-[#11302b] to-[#1a4a40] text-white rounded-lg font-semibold hover:from-[#0d251f] hover:to-[#11302b] transition text-sm sm:text-base"
                 >
                   {showEditProfile ? "Close" : "Edit Profile"}
                 </button>
@@ -404,7 +404,7 @@ function ProfileModal({
                       onMessage(profileUser);
                       onClose();
                     }}
-                    className="px-4 sm:px-6 py-2.5 bg-gradient-to-r from-[#11302b] to-[#1a4a40] text-white rounded-lg font-semibold hover:from-[#0d251f] hover:to-[#11302b] transition flex items-center gap-2 text-sm sm:text-base"
+                    className="px-4 sm:px-6 py-2.5 bg-linear-to-r from-[#11302b] to-[#1a4a40] text-white rounded-lg font-semibold hover:from-[#0d251f] hover:to-[#11302b] transition flex items-center gap-2 text-sm sm:text-base"
                   >
                     <svg
                       className="w-4 h-4 sm:w-5 sm:h-5"
@@ -483,7 +483,7 @@ function ProfileModal({
                   )}
                   <button
                     onClick={() => coverInputRef.current?.click()}
-                    className="mt-4 inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-[#11302b] to-[#1a4a40] px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow hover:from-[#0d251f] hover:to-[#11302b] transition"
+                    className="mt-4 inline-flex items-center justify-center rounded-lg bg-linear-to-r from-[#11302b] to-[#1a4a40] px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow hover:from-[#0d251f] hover:to-[#11302b] transition"
                   >
                     Choose Cover
                   </button>
@@ -534,7 +534,7 @@ function ProfileModal({
                 </button>
                 <button
                   onClick={handleSaveProfile}
-                  className="px-4 sm:px-6 py-2 sm:py-3 rounded-lg bg-gradient-to-r from-[#11302b] to-[#1a4a40] text-white font-semibold hover:from-[#0d251f] hover:to-[#11302b] disabled:opacity-60 text-xs sm:text-sm"
+                  className="px-4 sm:px-6 py-2 sm:py-3 rounded-lg bg-linear-to-r from-[#11302b] to-[#1a4a40] text-white font-semibold hover:from-[#0d251f] hover:to-[#11302b] disabled:opacity-60 text-xs sm:text-sm"
                   disabled={savingProfile}
                 >
                   {savingProfile ? "Saving..." : "Save Changes"}
@@ -769,7 +769,7 @@ function ProfileModal({
               </button>
               <button
                 onClick={handleReportSubmit}
-                className="flex-1 px-6 py-3 bg-gradient-to-r from-[#11302b] to-[#1a4a40] text-white rounded-xl font-semibold hover:from-[#0d251f] hover:to-[#11302b] transition"
+                className="flex-1 px-6 py-3 bg-linear-to-r from-[#11302b] to-[#1a4a40] text-white rounded-xl font-semibold hover:from-[#0d251f] hover:to-[#11302b] transition"
               >
                 Submit Report
               </button>
